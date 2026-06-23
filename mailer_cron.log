@@ -1,0 +1,34 @@
+2026-06-23 11:31:02,412 [INFO] Starting Royalty Mailer Job at 2026-06-23 11:31:02.412704
+2026-06-23 11:31:02,413 [INFO] Fetching pending passes from CGW_OCR database...
+2026-06-23 11:31:04,136 [INFO] Fetching logged rcodes from Royalty_pass database...
+2026-06-23 11:31:04,809 [INFO] Filtering passes...
+2026-06-23 11:31:04,812 [INFO] Found 15 pending passes. Fetching email mapping...
+2026-06-23 11:31:05,472 [INFO] Processing 5 records for leaseholder: ML3103001425
+2026-06-23 11:31:05,474 [INFO] Could not find 12hr email mapping for leaseholder_code: ML3103001425
+2026-06-23 11:31:05,474 [INFO] Processing 2 records for leaseholder: ML3104000125
+2026-06-23 11:31:07,754 [INFO] Failed to send email to anubhavaman@ghcl.co.in. Error: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c8bc2c8de8bsm8704001a12.6 - gsmtp')
+2026-06-23 11:31:10,555 [INFO] Failed to send email to anubhav.aman.92@gmail.com. Error: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2c7437002aesm97512215ad.37 - gsmtp')
+2026-06-23 11:31:10,556 [INFO] Processing 2 records for leaseholder: ML3104000425
+2026-06-23 11:31:12,544 [INFO] Failed to send email to anubhav.aman.92@gmail.com. Error: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-84564e7687csm9840653b3a.35 - gsmtp')
+2026-06-23 11:31:12,545 [INFO] Processing 6 records for leaseholder: ML3106000325
+2026-06-23 11:31:14,455 [INFO] Failed to send email to anubhav.aman.92@gmail.com. Error: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2c7436af22bsm92641635ad.10 - gsmtp')
+2026-06-23 11:31:14,456 [INFO] Job completed successfully.
+2026-06-23 11:33:59,480 [INFO] Starting Royalty Mailer Job at 2026-06-23 11:33:59.480872
+2026-06-23 11:33:59,481 [INFO] Fetching pending passes from CGW_OCR database...
+2026-06-23 11:34:00,598 [INFO] Fetching logged rcodes from Royalty_pass database...
+2026-06-23 11:34:01,474 [INFO] Filtering passes...
+2026-06-23 11:34:01,476 [INFO] Found 15 pending passes. Fetching email mapping...
+2026-06-23 11:34:02,331 [INFO] Processing 5 records for leaseholder: ML3103001425
+2026-06-23 11:34:02,333 [INFO] Could not find 12hr email mapping for leaseholder_code: ML3103001425
+2026-06-23 11:34:02,333 [INFO] Processing 2 records for leaseholder: ML3104000125
+2026-06-23 11:34:05,992 [INFO] Successfully sent email to anubhavaman@ghcl.co.in
+2026-06-23 11:34:06,844 [INFO] Logged email sent to anubhavaman@ghcl.co.in for leaseholder ML3104000125 (Type: 2HR)
+2026-06-23 11:34:10,634 [INFO] Successfully sent email to anubhav.aman.92@gmail.com
+2026-06-23 11:34:11,791 [INFO] Logged email sent to anubhav.aman.92@gmail.com for leaseholder ML3104000125 (Type: 12HR)
+2026-06-23 11:34:11,792 [INFO] Processing 2 records for leaseholder: ML3104000425
+2026-06-23 11:34:15,720 [INFO] Successfully sent email to anubhav.aman.92@gmail.com
+2026-06-23 11:34:16,583 [INFO] Logged email sent to anubhav.aman.92@gmail.com for leaseholder ML3104000425 (Type: 12HR)
+2026-06-23 11:34:16,584 [INFO] Processing 6 records for leaseholder: ML3106000325
+2026-06-23 11:34:19,939 [INFO] Successfully sent email to anubhav.aman.92@gmail.com
+2026-06-23 11:34:20,826 [INFO] Logged email sent to anubhav.aman.92@gmail.com for leaseholder ML3106000325 (Type: 12HR)
+2026-06-23 11:34:20,827 [INFO] Job completed successfully.
